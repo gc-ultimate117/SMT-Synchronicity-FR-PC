@@ -6,6 +6,8 @@
 [![Plateforme](https://img.shields.io/badge/Plateforme-PC_Windows-informational)](#guide-dinstallation)
 [![Format de patch](https://img.shields.io/badge/Patch-bsdiff_binaire-success)](#architecture-technique-et-legalite)
 
+**Page du projet : [personalegrimoireducoeur.fr/synchronicity](https://personalegrimoireducoeur.fr/synchronicity/)**
+
 Développé par le studio **Team Ladybug** (*Record of Lodoss War: Deedlit in Wonder Labyrinth*, *Touhou Luna Nights*) sous la supervision d'**Atlus**, *Synchronicity Prologue* est un jeu d'action et de plateformes de type Metroidvania sorti fin 2017 pour célébrer le lancement de *Shin Megami Tensei: Strange Journey Redux*.
 
 Le jeu met en scène Jack Frost et Pyro Jack au cœur du Schwarzwelt dans une mission d'investigation en territoire hostile. N'ayant jamais fait l'objet d'une sortie officielle en dehors du Japon, ce projet propose une adaptation complète en langue française, respectant l'univers de la licence Megaten et intégrant une gestion intégrale des caractères accentués.
@@ -58,6 +60,8 @@ Le patcher est conçu pour respecter scrupuleusement la propriété intellectuel
 * Une copie locale du jeu (dossier original contenant `synchronicity.exe` et le sous-dossier `data`, ou archive `.rar` / `.zip` correspondante).
 
 ### Procédure d'application
+
+Le tutoriel d'installation est aussi disponible sur le site : [personalegrimoireducoeur.fr/synchronicity](https://personalegrimoireducoeur.fr/synchronicity/#installer).
 
 1. Téléchargez l'archive `SMT-Synchronicity-FR-Patcher-v1.0.zip` depuis la page des publications du projet.
 2. Décompressez le dossier du patcher sur votre ordinateur.
@@ -113,3 +117,11 @@ Cette fonctionnalité s'active automatiquement au lancement du jeu lorsque le cl
 * **bsdiff** : Algorithme de patch différentiel binaire par Colin Percival.
 
 Projet non officiel à visée communautaire et sans but lucratif. Tous les droits relatifs à la licence et à l'univers de Shin Megami Tensei appartiennent à Atlus / Sega.
+
+---
+
+## Liens
+
+* [Page du projet sur le site](https://personalegrimoireducoeur.fr/synchronicity/)
+* [Installation](https://personalegrimoireducoeur.fr/synchronicity/#installer)
+* [Fiche du jeu](https://personalegrimoireducoeur.fr/jeux/shin-megami-tensei-synchronicity-prologue-pc-fr/)
